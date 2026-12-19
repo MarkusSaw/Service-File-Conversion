@@ -17,7 +17,7 @@ public class UploadFile {
     @Value("${minio.bucket}")
     private String bucket;
 
-    public void upload(byte[] data , String contentType , String key) throws Exception{
+    public void upload(byte[] data, String contentType, String key) throws Exception {
         ByteArrayInputStream inputStream = new ByteArrayInputStream(data);
         minioClient.putObject(
                 PutObjectArgs.builder()

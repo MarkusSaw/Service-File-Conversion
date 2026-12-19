@@ -6,7 +6,7 @@ import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
 import service.file.conversion.exception.FileProcessingException;
-import service.file.conversion.inbox.InboxService;
+import service.file.conversion.service.InboxService;
 import service.file.conversion.service.FileProcessingService;
 
 @Slf4j
@@ -38,3 +38,4 @@ public class FileConversionListener {
         }
     }
 }
+

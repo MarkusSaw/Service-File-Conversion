@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 import service.file.conversion.dto.ExtractedFile;
 
 @Component
-public class ZipConverter implements Converter,ZipExtractor {
+public class ZipConverter implements Converter, ZipExtractor {
 
     @Override
     public boolean supports(String fileType) {

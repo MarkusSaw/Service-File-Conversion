@@ -6,10 +6,10 @@ import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 
 @Component
-public class PngConverter implements Converter{
+public class PngConverter implements Converter {
 
     @Override
-    public boolean supports (String fileType){
+    public boolean supports(String fileType) {
         return "png".equalsIgnoreCase(fileType);
     }
 

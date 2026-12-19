@@ -1,8 +1,9 @@
-package service.file.conversion.inbox;
+package service.file.conversion.service;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import service.file.conversion.dao.InboxMessageRepository;
 
 @Service
 @RequiredArgsConstructor

@@ -8,7 +8,7 @@ import java.io.ByteArrayOutputStream;
 public class TxtConverter implements Converter {
 
     @Override
-    public boolean supports (String fileType){
+    public boolean supports(String fileType) {
         return "txt".equalsIgnoreCase(fileType);
     }
 

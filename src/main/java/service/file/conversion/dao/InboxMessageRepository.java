@@ -1,9 +1,10 @@
-package service.file.conversion.inbox;
+package service.file.conversion.dao;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
+import service.file.conversion.model.InboxMessage;
 
 public interface InboxMessageRepository extends JpaRepository<InboxMessage, String> {
 
